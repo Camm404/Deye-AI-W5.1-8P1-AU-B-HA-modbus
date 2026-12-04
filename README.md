@@ -1,6 +1,6 @@
 
 # Deye-AI-W5.1-8P1-AU-B-modbus
-This file brings information from your 1ph Deye AI-W5.1-8P1-AU-B inverter's wifi module into Home Assistant via Modbus TCP. This is not for the older Solaman style unit. Requires Deye dongle firmware 1.7.2 
+This file brings information from your 1ph Deye AI-W5.1-8P1-AU-B inverter's wifi module into Home Assistant via Modbus TCP over your local network, no cloud. This is not for the older Solaman style unit. Requires Deye dongle firmware 1.7.2 
 Home Assistant will read various data from your invertor's Wi-Fi dongle. This just makes that easier to setup.
 
 1. Place modbus.yaml in your home assistant directory, add **modbus: !include modbus.yaml** in configuration.yaml 
