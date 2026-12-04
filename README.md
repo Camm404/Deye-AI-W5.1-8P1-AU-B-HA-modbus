@@ -8,7 +8,7 @@ Home Assistant will read various data from your invertor's Wi-Fi dongle. This ju
 3. Turn the 2nd comms link on in the wifi module webpage, set to modbus TCP. Set the port to 502.
 3. HA should load up all the entities. If it's not -   a) Is your dongle firmware up to date? If it's not you won't have a 2nd connection available.
       b) Is your HA up to date? You'll want 2026.9 using this specific method.
-      c) If you're not getting modbus data, use Modbus Manager on a pc to poll the wifi dongle using 'read holding registers' in decimal. This is a good list to read data https://modbusmanager.com/deye-sunsynk-growatt-    modbus.html you'll find support there for 3ph units too, just load the different addresses in. 
+      c) If you're not getting modbus data, use Modbus Manager on a pc to poll the wifi dongle using 'read holding registers' in decimal. This is a good list to read data https://modbusmanager.com/deye-sunsynk-growatt-modbus.html you'll find support there for 3ph units too, just load the different addresses in. 
 4. Don't set it to poll too often, given it's also running the Deye cloud.
 5. If you know enough to get yourself into trouble but not enough to get out of it, DON'T WRITE DATA, only read it. I cannot stress this enough
 
