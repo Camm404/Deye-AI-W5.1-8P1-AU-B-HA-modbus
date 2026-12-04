@@ -21,6 +21,8 @@ By downloading, installing, or running this code, you agree to these terms.
 There is no licence, I'm not a programmer, I just couldn't find anything online for the newer Wi-Fi dongles that had it all spelled out in a way I understood it. This is to help others like me.   
 Don't be a tard and brick your inverter by not understanding what you're doing, stick with the Deye cloud app. 
 The graphic is 'Power Flow Card Plus' and the bar graph is just a Distribution Card. 
+
+
 <img width="566" height="736" alt="deye" src="https://github.com/user-attachments/assets/a98d5bcd-dd2d-46c8-9567-f627a359455a" />
 <img width="967" height="628" alt="sample" src="https://github.com/user-attachments/assets/b5d4c864-b415-4967-806b-37b9b30100d9" />
 
