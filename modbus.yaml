@@ -1,0 +1,260 @@
+
+  - name: deye
+    type: tcp
+    host: *insert wifi module IP address here*
+    port: 502
+    timeout: 5
+    delay: 2
+    sensors:
+      - name: "Deye Battery Voltage"
+        slave: 1
+        address: 183
+        input_type: holding
+        data_type: uint16
+        scale: 0.01
+        precision: 2
+        unit_of_measurement: "V"
+        scan_interval: 120
+
+      - name: "Deye Battery SOC"
+        slave: 1
+        address: 184
+        input_type: holding
+        data_type: uint16
+        unit_of_measurement: "%"
+        scan_interval: 30
+
+      - name: "Deye Grid Frequency"
+        slave: 1
+        address: 192
+        input_type: holding
+        data_type: uint16
+        scale: 0.01
+        precision: 2
+        unit_of_measurement: "Hz"
+        scan_interval: 120
+
+      - name: "Deye AC Frequency"
+        slave: 1
+        address: 193
+        input_type: holding
+        data_type: uint16
+        scale: 0.01
+        precision: 2
+        unit_of_measurement: "Hz"
+        scan_interval: 120
+
+      - name: "Deye Battery Current"
+        slave: 1
+        address: 191
+        input_type: holding
+        data_type: int16
+        scale: 0.01
+        precision: 2
+        unit_of_measurement: "A"
+        scan_interval: 60
+
+      - name: "Deye Battery Power"
+        slave: 1
+        address: 190
+        input_type: holding
+        data_type: int16
+        unit_of_measurement: "W"
+        scan_interval: 10
+
+      - name: "Deye Battery Temperature"
+        slave: 1
+        address: 182
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        offset: -100
+        precision: 1
+        unit_of_measurement: "°C"
+        scan_interval: 200
+
+      - name: "Deye Grid Power"
+        slave: 1
+        address: 169
+        input_type: holding
+        data_type: int16
+        unit_of_measurement: "W"
+        scan_interval: 10
+
+      - name: "Deye Grid Voltage"
+        slave: 1
+        address: 150
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "V"
+        scan_interval: 60
+
+      - name: "Deye Inverter Output Power"
+        slave: 1
+        address: 175
+        input_type: holding
+        data_type: int16
+        unit_of_measurement: "W"
+        scan_interval: 10
+
+      - name: "Deye Load Power"
+        slave: 1
+        address: 178
+        input_type: holding
+        data_type: int16
+        unit_of_measurement: "W"
+        scan_interval: 10
+
+      - name: "Deye PV1 Power"
+        slave: 1
+        address: 186
+        input_type: holding
+        data_type: uint16
+        unit_of_measurement: "W"
+        scan_interval: 30
+
+      - name: "Deye PV2 Power"
+        slave: 1
+        address: 187
+        input_type: holding
+        data_type: uint16
+        unit_of_measurement: "W"
+        scan_interval: 30
+
+      - name: "Deye PV1 Voltage"
+        slave: 1
+        address: 109
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "V"
+        scan_interval: 30
+
+      - name: "Deye PV1 Current"
+        slave: 1
+        address: 110
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "A"
+        scan_interval: 30
+
+      - name: "Deye PV2 Voltage"
+        slave: 1
+        address: 111
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "V"
+        scan_interval: 30
+
+      - name: "Deye PV2 Current"
+        slave: 1
+        address: 112
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "A"
+        scan_interval: 30
+
+      - name: "Deye DC Transformer Temperature"
+        slave: 1
+        address: 90
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        offset: -100
+        precision: 1
+        unit_of_measurement: "°C"
+        scan_interval: 120
+
+      - name: "Deye Radiator Temperature"
+        slave: 1
+        address: 91
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        offset: -100
+        precision: 1
+        unit_of_measurement: "°C"
+        scan_interval: 130
+
+      - name: "Deye Battery Charge Today"
+        slave: 1
+        address: 70
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye Battery Discharge Today"
+        slave: 1
+        address: 71
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye Grid Bought Today"
+        slave: 1
+        address: 76
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye Grid Sold Today"
+        slave: 1
+        address: 77
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye Load Energy Today"
+        slave: 1
+        address: 84
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye PV Energy Today"
+        slave: 1
+        address: 108
+        input_type: holding
+        data_type: uint16
+        scale: 0.1
+        precision: 1
+        unit_of_measurement: "kWh"
+        scan_interval: 200
+
+      - name: "Deye Run State"
+        slave: 1
+        address: 59
+        input_type: holding
+        data_type: uint16
+        scan_interval: 20
+
+    binary_sensors:
+      - name: "Deye Grid Relay Closed"
+        slave: 1
+        address: 194
+        input_type: holding
+        scan_interval: 20
