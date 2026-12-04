@@ -4,7 +4,7 @@ This file brings information from your 1ph Deye AI-W5.1-8P1-AU-B inverter's wifi
 Home Assistant will read various data from your invertor's Wi-Fi dongle. This just makes that easier to setup.
 
 1. Place modbus.yaml in your home assistant directory, add **modbus: !include modbus.yaml** in configuration.yaml 
-2. Work out the IP address of the Wi-Fi module using your router - I had to set the IP address to manual, reserving the lease wouldn't stop it changing
+2. Work out the IP address of the Wi-Fi module using your router. Type the address into modbus.yaml. I had to set the IP address to manual inside the dongle settings, reserving the DHCP lease wouldn't stop it changing
 3. Turn the 2nd comms link on in the wifi module webpage, set to modbus TCP. Set the port to 502.
 3. HA should load up all the entities. If it's not -   a) Is your dongle firmware up to date? If it's not you won't have a 2nd connection available.
       b) Is your HA up to date? You'll want 2026.9 using this specific method.
